@@ -7,37 +7,37 @@ Made by [Remotejobify](https://remotejobify.app/). The same table, with links to
 ## Today's numbers
 
 <!-- numbers:start -->
-On 17 December 2026, 27,122 remote jobs were open to people in the US (49.8% of all the remote jobs we list), 4,289 to people in the UK (7.9%) and 3,600 to people in Germany (6.6%). Remote jobs were open to people in 236 countries in all.
+On 18 December 2026, 27,012 remote jobs were open to people in the US (49.7% of all the remote jobs we list), 4,295 to people in the UK (7.9%) and 3,594 to people in Germany (6.6%). Remote jobs were open to people in 236 countries in all.
 
 | Country | Remote jobs open | Share of all remote jobs | Open to anyone, anywhere | Change on a week ago |
 | --- | ---: | ---: | ---: | --- |
-| United States | 27,122 | 49.8% | 1.8% | down 2% |
-| United Kingdom | 4,289 | 7.9% | 11.3% | down 3% |
-| Canada | 4,235 | 7.8% | 11.5% | down 3% |
-| Germany | 3,600 | 6.6% | 13.5% | down 2% |
-| Philippines | 3,597 | 6.6% | 13.5% | down 1% |
-| Poland | 2,803 | 5.1% | 17.3% | no change |
-| Spain | 2,627 | 4.8% | 18.5% | down 2% |
-| France | 2,382 | 4.4% | 20.4% | down 1% |
-| Netherlands | 2,251 | 4.1% | 21.5% | down 2% |
-| Mexico | 2,158 | 4.0% | 22.5% | up 1% |
-| Portugal | 2,111 | 3.9% | 23.0% | down 2% |
-| Argentina | 2,067 | 3.8% | 23.5% | down 1% |
-| Colombia | 2,047 | 3.8% | 23.7% | down 2% |
-| Romania | 2,044 | 3.7% | 23.7% | down 2% |
-| Ireland | 2,042 | 3.7% | 23.8% | down 2% |
-| Brazil | 2,017 | 3.7% | 24.0% | down 3% |
-| India | 2,013 | 3.7% | 24.1% | down 2% |
-| Italy | 1,971 | 3.6% | 24.6% | down 2% |
-| Czechia | 1,912 | 3.5% | 25.4% | down 1% |
-| Bulgaria | 1,910 | 3.5% | 25.4% | down 1% |
-| Hungary | 1,860 | 3.4% | 26.1% | down 1% |
-| Ukraine | 1,860 | 3.4% | 26.1% | down 1% |
-| Estonia | 1,820 | 3.3% | 26.6% | down 1% |
-| Lithuania | 1,815 | 3.3% | 26.7% | down 1% |
-| Sweden | 1,809 | 3.3% | 26.8% | down 2% |
+| United States | 27,012 | 49.7% | 1.8% | down 2% |
+| United Kingdom | 4,295 | 7.9% | 11.2% | down 2% |
+| Canada | 4,222 | 7.8% | 11.4% | down 3% |
+| Germany | 3,594 | 6.6% | 13.4% | down 3% |
+| Philippines | 3,585 | 6.6% | 13.4% | down 1% |
+| Poland | 2,803 | 5.2% | 17.1% | no change |
+| Spain | 2,619 | 4.8% | 18.3% | down 2% |
+| France | 2,370 | 4.4% | 20.3% | down 2% |
+| Netherlands | 2,246 | 4.1% | 21.4% | down 2% |
+| Mexico | 2,151 | 4.0% | 22.3% | no change |
+| Portugal | 2,105 | 3.9% | 22.8% | down 2% |
+| Argentina | 2,063 | 3.8% | 23.3% | down 1% |
+| Colombia | 2,048 | 3.8% | 23.4% | down 2% |
+| Romania | 2,043 | 3.8% | 23.5% | down 2% |
+| Ireland | 2,026 | 3.7% | 23.7% | down 3% |
+| Brazil | 2,021 | 3.7% | 23.8% | down 3% |
+| India | 1,987 | 3.7% | 24.2% | down 4% |
+| Italy | 1,965 | 3.6% | 24.4% | down 2% |
+| Bulgaria | 1,899 | 3.5% | 25.3% | down 2% |
+| Czechia | 1,898 | 3.5% | 25.3% | down 2% |
+| Ukraine | 1,861 | 3.4% | 25.8% | down 1% |
+| Hungary | 1,855 | 3.4% | 25.9% | down 1% |
+| Estonia | 1,811 | 3.3% | 26.5% | down 2% |
+| Lithuania | 1,807 | 3.3% | 26.6% | down 1% |
+| Sweden | 1,805 | 3.3% | 26.6% | down 3% |
 
-Every country is in [data/latest.csv](data/latest.csv). [data/history.csv](data/history.csv) has all 28 days since 20 November 2026.
+Every country is in [data/latest.csv](data/latest.csv). [data/history.csv](data/history.csv) has all 29 days since 20 November 2026.
 <!-- numbers:end -->
 
 ## The files
